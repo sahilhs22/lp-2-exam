@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cloud VM Static Site</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">MyStaticSite</div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#deploy">Deployment</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Static Website on a Cloud VM</h1>
+          <p>
+            Deployed on a virtual machine with Nginx, secured networking rules,
+            and remote updates via SSH + Git.
+          </p>
+          <div class="buttons">
+            <a class="btn primary" href="#deploy">View Steps</a>
+            <a class="btn" href="#features">See Features</a>
+          </div>
+          <p class="meta" id="status">Server check: not run yet</p>
+        </div>
+        <div class="card">
+          <h3>Quick Info</h3>
+          <ul>
+            <li>Server: Nginx</li>
+            <li>Ports: 80/443</li>
+            <li>Remote update: Git push</li>
+            <li>OS: Ubuntu Linux VM</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Features</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Fast</h3>
+            <p>Static files served directly by Nginx.</p>
+          </div>
+          <div class="card">
+            <h3>Public</h3>
+            <p>Accessible via the VM public IP (and optional domain).</p>
+          </div>
+          <div class="card">
+            <h3>Updatable</h3>
+            <p>Update content remotely using SSH and Git.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="deploy" class="section alt">
+      <div class="container">
+        <h2>Deployment Overview</h2>
+        <ol>
+          <li>Create VM instance and allow inbound HTTP (80).</li>
+          <li>Install Nginx and publish files to <code>/var/www/my-site</code>.</li>
+          <li>Configure a server block for the site.</li>
+          <li>Enable a Git-based remote update workflow.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Example email: <a href="mailto:you@example.com">you@example.com</a></p>
+        <p class="small">Replace with your real info for submission.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> MyStaticSite</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

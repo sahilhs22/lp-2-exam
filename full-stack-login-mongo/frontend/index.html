@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Login / Register</h1>
+      <p class="muted">Stores usernames + hashed passwords in MongoDB.</p>
+    </header>
+
+    <section class="card">
+      <div class="tabs" role="tablist" aria-label="Auth tabs">
+        <button class="tab active" id="tab-login" type="button">Login</button>
+        <button class="tab" id="tab-register" type="button">Register</button>
+      </div>
+
+      <form id="form-login" class="form" autocomplete="off">
+        <label>
+          Username
+          <input name="username" required minlength="3" maxlength="50" />
+        </label>
+        <label>
+          Password
+          <input name="password" type="password" required minlength="8" maxlength="72" />
+        </label>
+        <button class="btn primary" type="submit">Login</button>
+      </form>
+
+      <form id="form-register" class="form hidden" autocomplete="off">
+        <label>
+          Username
+          <input name="username" required minlength="3" maxlength="50" />
+        </label>
+        <label>
+          Password
+          <input name="password" type="password" required minlength="8" maxlength="72" />
+        </label>
+        <button class="btn" type="submit">Create account</button>
+      </form>
+
+      <div id="message" class="message" aria-live="polite"></div>
+
+      <div class="footnote">
+        <p>
+          API base: <code id="apiBase"></code>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Optional: create frontend/config.js from config.js.example to set window.API_BASE -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

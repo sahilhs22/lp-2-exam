@@ -1,0 +1,36 @@
+:root{
+  --bg:#0b1220;
+  --card:#121c33;
+  --text:#e8eefc;
+  --muted:#b7c3e6;
+  --border:rgba(255,255,255,.12);
+  --accent:#6ea8fe;
+  --ok:#3ddc97;
+  --bad:#ff6b6b;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.container{max-width:520px;margin:0 auto;padding:38px 16px}
+.header h1{margin:0 0 6px}
+.muted{margin:0;color:var(--muted)}
+
+.card{margin-top:18px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+
+.tabs{display:flex;gap:10px;margin-bottom:12px}
+.tab{flex:1;padding:10px;border-radius:12px;border:1px solid var(--border);background:transparent;color:var(--muted);cursor:pointer}
+.tab.active{color:var(--text);border-color:rgba(110,168,254,.6)}
+
+.form{display:grid;gap:12px}
+label{display:grid;gap:6px;color:var(--muted)}
+input{padding:10px 12px;border-radius:12px;border:1px solid var(--border);background:rgba(0,0,0,.15);color:var(--text)}
+
+.btn{padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--text);cursor:pointer}
+.btn.primary{background:linear-gradient(90deg, var(--accent), #00d4ff);border:none;color:#041022;font-weight:700}
+
+.message{margin-top:12px;min-height:20px;color:var(--muted)}
+.message.ok{color:var(--ok)}
+.message.bad{color:var(--bad)}
+
+.hidden{display:none}
+.footnote{margin-top:10px;color:var(--muted);font-size:13px}
+code{color:var(--text)}
